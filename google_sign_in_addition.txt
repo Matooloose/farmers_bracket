@@ -1,0 +1,5 @@
+# Add the google_sign_in package for Google social login
+# See: https://pub.dev/packages/google_sign_in
+
+dependencies:
+  google_sign_in: ^6.2.1
